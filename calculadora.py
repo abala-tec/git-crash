@@ -4,7 +4,7 @@ while True:
     a = input("Primer número: ")
     if a == "salir":
         break
-    op = input("Operación (+, -, *, /): ")
+    op = input("Operación (+, -, *, /, ^): ")
     b = input("Segundo número: ")
 
     try:
@@ -21,6 +21,8 @@ while True:
         print("Resultado:", a * b)
     elif op == "/":
         print("Resultado:", a / b if b != 0 else "No se puede dividir entre 0")
+    elif op == "^":
+        print("Resultado:", a ** b)
     else:
         print("Operación inválida")
     print()
